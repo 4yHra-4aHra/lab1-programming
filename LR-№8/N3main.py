@@ -1,4 +1,4 @@
-from math_utils import *
+from N3_math_utils import *
 
 print(f"Сложение: 10 + 5 = {add(10, 5)}")
 print(f"Вычитание: 10 - 5 = {subtract(10, 5)}")

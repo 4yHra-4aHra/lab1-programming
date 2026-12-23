@@ -2,7 +2,7 @@
 
 #include <iostream>
 
-#include "MATH_UTILS.h"
+#include "N3_MATH_UTILS.h"
 int main() {
   SetConsoleOutputCP(CP_UTF8);  // Устанавливаем кодировку UTF-8
   SetConsoleCP(CP_UTF8);        // И для ввода тоже

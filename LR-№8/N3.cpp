@@ -1,6 +1,6 @@
 #include <iostream>
 
-#include "MATH_UTILS.h"
+#include "N3_MATH_UTILS.h"
 
 int gcd(int a, int b) {
   while (b != 0) {
